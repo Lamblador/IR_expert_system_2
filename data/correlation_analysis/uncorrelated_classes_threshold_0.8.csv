@@ -1,0 +1,53 @@
+class_name,original_index
+C─H alkyl methyl 1260 strong/1380 weak/2870 medium to strong/2960 medium to strong,0
+C─H alkyl methylene 1470 strong/2850 medium to strong/2925 medium to strong,1
+C─H alkyl methine 2890 weak,2
+C─H vinyl C═CH2 900 strong/2975 medium/3080 medium,3
+C─H vinyl C═CH 3020 medium,4
+C─H vinyl cis-disubstituted alkenes 670–700 strong,6
+C─H vinyl trisubstituted alkenes 800–840 strong to medium,8
+C─H aromatic benzene/sub. benzene 3070 weak,9
+C─H aromatic monosubstituted benzene 700–750 strong,10
+C─H aromatic ortho-disub. benzene 750 strong,12
+C─H aromatic meta-disub. benzene 750–800 strong,13
+C─H aromatic para-disub. benzene 800–860 strong,15
+C─H alkynes any 3300 medium,16
+C─H aldehydes any 2720 medium,17
+"C═C acyclic C═C cis-1,2-disub. alkenes 1660 medium",21
+"C═C acyclic C═C trisub., tetrasub. alkenes 1670 weak",23
+C═C conjugated C═C dienes 1600 strong/1650 strong,24
+C═C with benzene ring dienes 1625 strong,25
+C═C with C═O dienes 1600 strong,26
+C═C C≡C disubst. alkynes 2190–2260 very weak (often indistinguishable),30
+C=O aldehyde/ketone saturated aliph./cyclic 6-membered 1720 ,31
+"C=O aldehyde/ketone α,β-unsaturated 1685 ",32
+C=O aldehyde/ketone aromatic ketones 1685 ,33
+C=O carboxylic acids/derivates saturated carboxylic acids 1710 ,35
+C=O carboxylic acids/derivates unsat./aromatic carb. acids 1680–1690 ,36
+C=O carboxylic acids/derivates esters and lactones 1735 influenced by conjugation and ring size (as with ketones),37
+C=O carboxylic acids/derivates anhydrides 1760 ,38
+C=O carboxylic acids/derivates acyl halides 1800 ,40
+C=O carboxylic acids/derivates amides 1650 associated amides,41
+C=O carboxylic acids/derivates amino acid zwitterions 1550–1610 ,42
+"O─H alcohols, phenols low concentration 3610–3670/high concentration 3200–3400 broad",43
+N─H primary amines any 3400–3500 strong/1560–1640 strong,45
+N─H secondary amines any > 3000 weak to medium,46
+N─H ammonium ions any 2400–3200 multiple broad peaks,47
+"C─O alcohols primary 1040–1060 strong, broad",48
+C─O alcohols secondary ~ 1100 strong,49
+C─O alcohols tertiary 1150–1200 medium,50
+C─O ethers aliphatic 1120,52
+C─O ethers aromatic 1220–1260,53
+C─N aliphatic amines any 1020–1220 often overlapped,56
+C─N C═N any 1615–1700 similar conjugation effects to C═O,57
+C─N C≡N (nitriles) unconjugated 2250 medium,58
+C─N C≡N (nitriles) conjugated 2230 medium,59
+C─N R─N═C═S (isothiocyanates) any 2140–1990,61
+C─X fluoroalkanes ordinary 1000–1100,62
+C─X chloroalkanes any 540–760 weak to medium,64
+C─X bromoalkanes any 500–600 medium to strong,65
+C─X iodoalkanes any 500 medium to strong,66
+N─O nitro compounds aliphatic 1540 stronger/aliphatic 1380 weaker,67
+N─O nitro compounds aromatic 1520 lower/1350 lower if conjugated,68
+P─C Organophosphorus compound aromatic 1440-1460 medium,69
+P─O phosphorus oxide bonded 1195-1250 strong,70

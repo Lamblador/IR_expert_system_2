@@ -1,0 +1,26 @@
+Class1,Class2,Correlation
+C─H vinyl C═CH2 900 strong/2975 medium/3080 medium,"C═C acyclic C═C 1,1-disub. alkenes 1655 medium",1.0
+C─H vinyl monosubstituted alkenes 900 strong/990 strong,C═C acyclic C═C monosub. alkenes 1645 medium,1.0
+C─H vinyl cis-disubstituted alkenes 670–700 strong,C─H vinyl trans-disubstituted alkenes 965 strong,1.0
+C─H aromatic monosubstituted benzene 700–750 strong,C─H aromatic monosubstituted benzene 690–710 strong,1.0
+C─H aromatic meta-disub. benzene 750–800 strong,C─H aromatic meta-disub. benzene 860–900 strong,1.0
+C─H alkynes any 3300 medium,C═C C≡C terminal alkynes 2100–2140 weak,1.0
+C─H aldehydes any 2720 medium,C─H aldehydes any 2820 medium,1.0
+"C═C acyclic C═C cis-1,2-disub. alkenes 1660 medium","C═C acyclic C═C trans-1,2-disub. alkenes 1675 medium",1.0
+C=O carboxylic acids/derivates anhydrides 1760 ,C=O carboxylic acids/derivates anhydrides 1820 ,1.0
+"O─H alcohols, phenols low concentration 3610–3670/high concentration 3200–3400 broad",C─O phenols any 1200,1.0
+O─H carboxylic acids low concentration 3500–3560/high concentration 3000 broad,C─O carboxylic acids any 1250–1300,1.0
+C=O carboxylic acids/derivates saturated carboxylic acids 1710 ,O─H carboxylic acids low concentration 3500–3560/high concentration 3000 broad,0.9992701172076798
+C=O carboxylic acids/derivates saturated carboxylic acids 1710 ,C─O carboxylic acids any 1250–1300,0.9992701172076798
+C─N C═N any 1615–1700 similar conjugation effects to C═O,C─N R─N─C (isocyanides) any 2165–2110,0.990315071900585
+C=O carboxylic acids/derivates esters and lactones 1735 influenced by conjugation and ring size (as with ketones),"C─O esters any 1100–1300 two bands (distinct from ketones, which do not possess a C─O bond)",0.9870365604109717
+P─O phosphorus oxide bonded 1195-1250 strong,P─O phosphorus oxide free 1250-1300 strong,0.9823614227780235
+C─H aromatic benzene/sub. benzene 3070 weak,C═C aromatic C═C any 1450/1500/1580/1600 weak to strong (usually 3 or 4),0.9788815536957799
+C─H vinyl C═CH 3020 medium,C═C C═C (both sp2) any 1640–1680 medium,0.9017355548729966
+C─X fluoroalkanes ordinary 1000–1100,"C─X fluoroalkanes trifluoromethyl 1100–1200 two strong, broad bands",0.8968137693324242
+C─H aldehydes any 2720 medium,C=O aldehyde/ketone aldehydes 1725 influenced by conjugation (as with ketones),0.877261598116526
+C─H aldehydes any 2820 medium,C=O aldehyde/ketone aldehydes 1725 influenced by conjugation (as with ketones),0.877261598116526
+C─H vinyl C═CH2 900 strong/2975 medium/3080 medium,C─H vinyl monosubstituted alkenes 900 strong/990 strong,0.828407905891398
+C─H vinyl C═CH2 900 strong/2975 medium/3080 medium,C═C acyclic C═C monosub. alkenes 1645 medium,0.828407905891398
+C─H vinyl monosubstituted alkenes 900 strong/990 strong,"C═C acyclic C═C 1,1-disub. alkenes 1655 medium",0.828407905891398
+C═C acyclic C═C monosub. alkenes 1645 medium,"C═C acyclic C═C 1,1-disub. alkenes 1655 medium",0.828407905891398

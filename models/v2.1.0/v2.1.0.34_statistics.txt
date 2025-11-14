@@ -1,0 +1,24 @@
+                  precision    recall  f1-score   support
+
+          alkane       0.71      0.96      0.82       818
+          methyl       0.65      0.92      0.76       740
+          alkene       0.00      0.00      0.00       192
+          alkyne       0.00      0.00      0.00        16
+        alcohols       0.00      0.00      0.00       300
+          amines       0.00      0.00      0.00       160
+        nitriles       0.00      0.00      0.00        35
+       aromatics       0.81      0.15      0.25       702
+   alkyl halides       0.00      0.00      0.00       313
+          esters       0.00      0.00      0.00       142
+         ketones       0.00      0.00      0.00       105
+       aldehydes       0.00      0.00      0.00        19
+carboxylic acids       0.00      0.00      0.00        76
+           ether       0.00      0.00      0.00       316
+    acyl halides       0.00      0.00      0.00        10
+          amides       0.00      0.00      0.00        66
+           nitro       0.00      0.00      0.00        63
+
+       micro avg       0.69      0.38      0.49      4073
+       macro avg       0.13      0.12      0.11      4073
+    weighted avg       0.40      0.38      0.34      4073
+     samples avg       0.69      0.40      0.49      4073
